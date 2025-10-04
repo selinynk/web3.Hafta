@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>See Card Slider</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="slide">
+        
+        <div
+          class="item"
+          id="Dublin"
+          style="background-image: url(./img/dublin.jpeg)"
+        >
+          <div class="content">
+            <div class="name">Dublin</div>
+            <div class="descript">
+              Canlı müzik ve tarih dolu bir kültür şehri.
+            </div>
+            <button class="see-btn" onclick="location.href='dublin.html'">
+              <b>See</b> more
+            </button>
+          </div>
+        </div>
+
+        
+        <div
+          class="item"
+          id="Edinburgh"
+          style="background-image: url(./img/edinburgh.jpeg)"
+        >
+          <div class="content">
+            <div class="name">Edinburgh</div>
+            <div class="descript">
+              Tarihi kaleleri, dar sokakları ve kültürel festivalleriyle ünlü bir şehir.
+            </div>
+            <button class="see-btn" onclick="location.href='edinburgh.html'">
+              <b>See</b> more
+            </button>
+          </div>
+        </div>
+
+      
+        <div
+          class="item"
+          id="Lisbon"
+          style="background-image: url(./img/lisbon.jpeg)"
+        >
+          <div class="content">
+            <div class="name">Lisbon</div>
+            <div class="descript">
+              Renkli sokakları, tarihi tramvayları ve deniz kenarıyla ünlü.
+            </div>
+            <button class="see-btn" onclick="location.href='lisbon.html'">
+              <b>See</b> more
+            </button>
+          </div>
+        </div>
+
+      
+        <div
+          class="item"
+          id="Tokyo"
+          style="background-image: url(./img/tokyo.jpeg)"
+        >
+          <div class="content">
+            <div class="name">Tokyo</div>
+            <div class="descript">
+              Geleneksel kültür ve modern şehir hayatının birleştiği, hareketli bir metropol.
+            </div>
+            <button class="see-btn" onclick="location.href='tokyo.html'">
+              <b>See</b> more
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
